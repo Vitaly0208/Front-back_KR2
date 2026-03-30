@@ -1,0 +1,108 @@
+.container {
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 40px;
+    background: rgba(20, 20, 35, 0.95);
+    border-radius: 16px;
+    border: 1px solid #bbc1c1;
+}
+
+.title {
+    text-align: center;
+    color: #e4efef;
+    margin-bottom: 35px;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+
+.error {
+    color: #ff0055;
+    background: rgba(255, 0, 85, 0.15);
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    border: 1px solid rgba(255, 0, 85, 0.4);
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.3);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.label {
+    font-weight: 600;
+    color: #eff4f4;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.input {
+    padding: 14px 18px;
+    background: rgba(10, 10, 20, 0.8);
+    border: 1px solid #eff4f4;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+
+.input::placeholder {
+    color: rgba(224, 224, 224, 0.4);
+}
+
+.button {
+    padding: 16px 24px;
+    background: linear-gradient(135deg, #527e80 0%, #4b848f 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #5b9698 0%, #539caa 100%);
+
+}
+
+.button:active {
+    transform: translateY(0);
+}
+
+.linkContainer {
+    text-align: center;
+    margin-top: 25px;
+    color: #888;
+    font-size: 14px;
+}
+
+.link {
+    color: #c2e8e8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.link:hover {
+    color: #b2d3d3;
+}

@@ -1,0 +1,170 @@
+.container {
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #d9e4e4;
+}
+
+.title {
+    color: #d9e4e4;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.headerActions {
+    display: flex;
+    gap: 15px;
+}
+
+.button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.createButton {
+    background: linear-gradient(135deg, #00ff88 0%, #039e56 100%);
+    color: #ffffff;
+}
+
+.createButton:hover {
+    background: linear-gradient(135deg, #00dd77 0%, #009550 100%);
+}
+
+.logoutButton {
+    background: transparent;
+    color: #ca1e57;
+    border: 2px solid #ca1e57;
+}
+
+.logoutButton:hover {
+    background: transparent;
+    color: #e64d81;
+    border: 2px solid #e64d81;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(20, 20, 35, 0.8);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.tableHead {
+    background: linear-gradient(135deg, rgba(0, 245, 255, 0.2) 0%, rgba(0, 212, 255, 0.1) 100%);
+}
+
+.tableRow {
+    border-bottom: 1px solid rgba(0, 245, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.tableRow:last-child {
+    border-bottom: none;
+}
+
+.tableCell {
+    padding: 18px;
+    text-align: left;
+    color: #e0e0e0;
+}
+
+.tableHeaderCell {
+    padding: 18px;
+    text-align: left;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.actionCell {
+    display: flex;
+    gap: 10px;
+}
+
+.viewButton {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #1d8a8f 0%, #006d83 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.viewButton:hover {
+    background: linear-gradient(135deg, #1795af 0%, #028aac 100%);
+}
+
+.deleteButton {
+    padding: 10px 20px;
+    background: transparent;
+    color: #ca1e57;
+    border: 2px solid #ca1e57;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.deleteButton:hover {
+    background: transparent;
+    color: #e64d81;
+    border: 2px solid #e64d81;
+
+}
+
+.editButton {
+    padding: 8px 16px;
+    background: #e4e1e4;
+    color: #0a0a0f;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.loading {
+    text-align: center;
+    padding: 80px;
+    color: #00f5ff;
+    font-size: 20px;
+    text-shadow: 0 0 10px rgba(0, 245, 255, 0.5);
+}
+
+.emptyMessage {
+    text-align: center;
+    padding: 80px;
+    color: #888;
+    font-size: 18px;
+}

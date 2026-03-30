@@ -1,0 +1,123 @@
+.container {
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #efe7ef;
+}
+
+.title {
+    color: #efe7ef;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.role {
+    color: #efe7ef;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.logoutButton {
+    padding: 8px 18px;
+    background: transparent;
+    color: #ca1e57;
+    border: 2px solid #ca1e57;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.logoutButton:hover {
+    background: transparent;
+    color: #e64d81;
+    border: 2px solid #e64d81;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #141423;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333355;
+}
+
+.table th,
+.table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #333355;
+}
+
+.table th {
+    background: #1a1a2e;
+    color: #efe7ef;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.table td {
+    color: #e0e0e0;
+}
+
+.editButton {
+    padding: 8px 16px;
+    background: #3f8f8c;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.editButton:hover {
+    background: #31b6b6;
+}
+
+.blockButton {
+    padding: 8px 16px;
+    background: transparent;
+    color: #ca1e57;
+    border: 2px solid #ca1e57;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.blockButton:hover {
+    background: transparent;
+    color: #e64d81;
+    border: 2px solid #e64d81;
+}
+
+.loading {
+    text-align: center;
+    padding: 60px;
+    color: #ece3ec;
+    font-size: 18px;
+}

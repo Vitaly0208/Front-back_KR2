@@ -1,0 +1,37 @@
+.container {
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 40px;
+    background: #141423;
+    border-radius: 12px;
+    border: 1px solid #ff4466;
+    text-align: center;
+}
+
+.title {
+    color: #ff4466;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.message {
+    color: #888;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.link {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #00d4ff;
+    color: #0a0a0f;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.link:hover {
+    background: #00b8e6;
+}
